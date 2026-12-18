@@ -10,7 +10,7 @@ const products = [
  {id:7,name:'BBQ Chicken Pizza',category:'Pizza',price:235,tag:'OVEN FAVOURITE',desc:'Tender chicken, smoky BBQ, red onion and mozzarella.',image:'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=78'},
  {id:8,name:'Loaded Fries',category:'Sides',price:95,tag:'THE SIDEKICK',desc:'Crispy fries, warm cheese sauce and house seasoning.',image:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=900&q=78'},
  {id:9,name:'Onion Rings',category:'Sides',price:85,tag:'GOLDEN & CRISP',desc:'Golden crunchy onion rings with a signature dipping sauce.',image:'https://images.unsplash.com/photo-1639024471283-03518883512d?w=900&q=78'},
- {id:10,name:'Lemon Mint',category:'Drinks',price:65,tag:'ICE COLD',desc:'Fresh lemon, mint and ice. The perfect sidekick to your meal.',image:'https://images.unsplash.com/photo-1513558161293-cdajcf081d9b?w=900&q=78'},
+ {id:10,name:'Lemon Mint',category:'Drinks',price:65,tag:'ICE COLD',desc:'Fresh lemon, mint and ice. The perfect sidekick to your meal.',image:'https://images.unsplash.com/photo-1555949366-819808d99159?w=900&q=78'},
  {id:11,name:'Classic Cola',category:'Drinks',price:45,tag:'COLD & FIZZY',desc:'An ice-cold classic to go with your favourite bite.',image:'https://images.unsplash.com/photo-1554866585-cd94860890b7?w=900&q=78'}
 ];
 const clips=[
@@ -18,7 +18,7 @@ const clips=[
  'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261212_185836_305ff7ff-0eaa-40a9-8ebd-80013923a8f3.mp4',
  'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261212_185838_789c527a-dfa7-4c0e-b4c7-0dfcd9f9d5cc.mp4'
 ];
-const fallbackImages = { Burgers:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85', Pizza:'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85', Sides:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=85', Drinks:'https://images.unsplash.com/photo-1513558161293-cdajcf081d9b?auto=format&fit=crop&w=1000&q=85' };
+const fallbackImages = { Burgers:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85', Pizza:'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85', Sides:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=85', Drinks:'https://images.unsplash.com/photo-1555949366-819808d99159?auto=format&fit=crop&w=1000&q=85' };
 function StoryVideo({src,poster}) {
  const ref=React.useRef(null);
  useEffect(()=>{
