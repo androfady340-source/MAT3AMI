@@ -44,6 +44,7 @@
     'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261212_185838_789c527a-dfa7-4c0e-b4c7-0dfcd9f9d5cc.mp4'
   ];
   const videos=urls.map(src=>{const v=document.createElement('video');v.crossOrigin='anonymous';v.muted=true;v.playsInline=true;v.preload='metadata';v.src=src;return v;});
+  still.onload=()=>{if(!paintedBitmap){const fw=Math.min(innerWidth*1.02,innerHeight*16/9),fh=fw*9/16;ctx.fillStyle='#110e09';ctx.fillRect(0,0,innerWidth,innerHeight);ctx.drawImage(still,(innerWidth-fw)/2,(innerHeight-fh)/2,fw,fh);}};
   const frameCache=new Map(),MAX_FRAMES=60,cacheCanvas=document.createElement('canvas'),cacheCtx=cacheCanvas.getContext('2d');
   cacheCanvas.width=960;cacheCanvas.height=540;
   let W=0,H=0,dpr=1,progress=0,lastClip=-1,lastFrameKey='',seekPending=false,desired=null,paintedBitmap=null,rafId=0;
@@ -98,7 +99,7 @@
     if(seekPending)return;
     if(Math.abs(v.currentTime-desired.time)<.035){captureCurrent(key);return;}
     seekPending=true;
-    const finish=()=>{seekPending=false;v.removeEventListener('seeked',finish);if(desired&&desired.clip===clip){captureCurrent(desired.key);if(desired.key!==key)requestFrame(desired.clip,desired.time);}};
+    const finish=()=>{seekPending=false;v.removeEventListener('seeked',finish);if(desired&&desired.clip===clip){if(desired.key===key)captureCurrent(key);else requestFrame(desired.clip,desired.time);}};
     v.addEventListener('seeked',finish,{once:true});
     try{v.currentTime=desired.time;}catch(e){seekPending=false;v.removeEventListener('seeked',finish);}
   }
