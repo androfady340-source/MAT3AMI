@@ -1,23 +1,24 @@
-# Cave Ostara
+# MAT3AMI
 
-A cinematic, three-section landing page for a fictional cheese affineur. The experience is built around full-screen section transitions, original cheese footage, WebGL chroma keying, and responsive design.
+A responsive restaurant website built with React and Vite.
 
 ## Run locally
+```bash
+npm install
+npm run dev
+```
 
-Open `index.html` in a modern browser. No framework, build step, database, or backend is required.
-
-## Deploy
-
-The repository is a static site and can be deployed directly to Vercel. Google Fonts and the original Higgsfield image/video assets are loaded from their source URLs.
+## Build
+```bash
+npm run build
+```
 
 ## Experience
+- Lightweight restaurant story: original video clips play only while their section is visible; no canvas frame-by-frame seeking or WebGL processing.
+- Full restaurant menu with Burgers, Pizza, Sides and Drinks categories.
+- Search, add-to-bag, quantity controls, subtotal and copyable order summary.
+- Responsive navigation and mobile-first layout.
+- Lazy-loaded menu photography and reduced-motion support.
 
-- The Ageing: looping cheese-wheel footage with WebGL green-screen removal.
-- The Separation: a timed five-wedge split sequence with honey ribbons.
-- The Board: the final plating video and tasting copy.
-- Wheel, touch-swipe, keyboard, section dots, navigation, reservation modal, and information modal interactions.
-- Responsive desktop, tablet, and phone layouts, with reduced-motion still-image behavior.
-
-## Reservation note
-
-The reservation form currently prepares a local request preview only. Connect a real booking endpoint or contact channel before accepting reservations.
+## Ordering
+The cart prepares a copyable order summary. Connect a WhatsApp number, payment provider or delivery backend to receive and process orders.
