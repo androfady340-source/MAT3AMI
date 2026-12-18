@@ -18,7 +18,8 @@ const clips=[
  'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261212_185836_305ff7ff-0eaa-40a9-8ebd-80013923a8f3.mp4',
  'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261212_185838_789c527a-dfa7-4c0e-b4c7-0dfcd9f9d5cc.mp4'
 ];
-const fallbackImages = { Burgers:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85', Pizza:'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85', Sides:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=85', Drinks:'https://images.unsplash.com/photo-1513558161293-cdajcf081d9b?auto=format&fit=crop&w=1000&q=85' };\nfunction StoryVideo({src,poster}) {
+const fallbackImages = { Burgers:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85', Pizza:'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85', Sides:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=85', Drinks:'https://images.unsplash.com/photo-1513558161293-cdajcf081d9b?auto=format&fit=crop&w=1000&q=85' };
+function StoryVideo({src,poster}) {
  const ref=React.useRef(null);
  useEffect(()=>{
   const video=ref.current;if(!video)return;
