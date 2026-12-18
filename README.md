@@ -1,18 +1,23 @@
-# MAT3AMI
+# Cave Ostara
 
-A static, responsive restaurant landing page for burgers, pizza, crispy chicken and sides.
+A cinematic, three-section landing page for a fictional cheese affineur. The experience is built around full-screen section transitions, original cheese footage, WebGL chroma keying, and responsive design.
 
 ## Run locally
 
-Open `index.html` in a browser. No build step, framework, database or backend is required.
+Open `index.html` in a modern browser. No framework, build step, database, or backend is required.
 
 ## Deploy
 
-Import this repository into Vercel or enable GitHub Pages. The site is a static HTML page and uses external image/video/font assets.
+The repository is a static site and can be deployed directly to Vercel. Google Fonts and the original Higgsfield image/video assets are loaded from their source URLs.
 
-## Notes
+## Experience
 
-- The hero uses the supplied Ember & Bun MP4 clips, a canvas, and Lenis smooth scrolling.
-- The menu includes sample product names and EGP prices; replace these with the restaurant's real menu before accepting orders.
-- The bag counter is front-end only. Checkout, WhatsApp support and order submission are placeholders and require real contact/payment integration.
-- For best performance and exact frame-by-frame reverse scrubbing, replace the browser video seeking with the MP4Box/WebCodecs frame-cache pipeline described in the original animation brief.
+- The Ageing: looping cheese-wheel footage with WebGL green-screen removal.
+- The Separation: a timed five-wedge split sequence with honey ribbons.
+- The Board: the final plating video and tasting copy.
+- Wheel, touch-swipe, keyboard, section dots, navigation, reservation modal, and information modal interactions.
+- Responsive desktop, tablet, and phone layouts, with reduced-motion still-image behavior.
+
+## Reservation note
+
+The reservation form currently prepares a local request preview only. Connect a real booking endpoint or contact channel before accepting reservations.
